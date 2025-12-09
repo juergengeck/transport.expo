@@ -1,0 +1,36 @@
+{
+  "name": "@transport/expo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Expo/React Native transport layer (re-exports @transport/core)",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "transport",
+    "expo",
+    "react-native"
+  ],
+  "author": "Lama Development Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
