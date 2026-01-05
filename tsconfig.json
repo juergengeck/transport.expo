@@ -12,7 +12,12 @@
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@transport/core": ["../transport.core/dist"],
+      "@lama/one.btle": ["/Users/gecko/src/uvc20251104/packages/one.btle/lib/typescript"]
+    }
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]

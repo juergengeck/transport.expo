@@ -29,7 +29,15 @@
   ],
   "author": "Lama Development Team",
   "license": "MIT",
-  "dependencies": {},
+  "dependencies": {
+    "@lama/one.btle": "^1.0.0",
+    "@transport/core": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@lama/one.btle": "^1.0.0",
+    "@transport/core": "^0.1.0",
+    "react-native": "*"
+  },
   "devDependencies": {
     "typescript": "^5.7.0"
   }
